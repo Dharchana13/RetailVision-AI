@@ -1,0 +1,6 @@
+[ 2026-07-27 19:44:48,265 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2026-07-27 19:44:48,280 ] 97 werkzeug - INFO -  * Debugger PIN: 661-150-393
+[ 2026-07-27 19:45:04,519 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 19:45:04] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 19:45:04,558 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 19:45:04] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+[ 2026-07-27 19:46:26,658 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 19:46:26] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 19:46:26,689 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 19:46:26] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -

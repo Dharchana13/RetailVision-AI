@@ -1,0 +1,132 @@
+/* Google Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background: #1f2937 !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #60a5fa !important;
+}
+
+/* Hero Section */
+section {
+    padding: 70px 0;
+}
+
+.display-4 {
+    font-weight: 700;
+}
+
+.lead {
+    color: #555;
+}
+
+/* Form Container */
+.form-container {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.form-input {
+    margin-bottom: 20px;
+}
+
+.form-input h6 {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+    text-align: left;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 .2rem rgba(37,99,235,.2);
+}
+
+/* Button */
+.predict-button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    background: #2563eb;
+    border: none;
+    transition: 0.3s;
+}
+
+.predict-button:hover {
+    background: #1d4ed8;
+}
+
+/* Results */
+.results {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.results h3 {
+    background: #ecfdf5;
+    color: #065f46;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+}

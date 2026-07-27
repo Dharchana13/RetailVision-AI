@@ -1,0 +1,14 @@
+[ 2026-07-27 20:25:45,330 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2026-07-27 20:25:45,333 ] 97 werkzeug - INFO -  * Debugger PIN: 661-150-393
+[ 2026-07-27 20:25:50,865 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:25:50] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 20:25:51,013 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:25:51] "GET /static/css/styles.css HTTP/1.1" 200 -
+[ 2026-07-27 20:30:10,643 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:30:10] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 20:30:10,663 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:30:10] "GET /static/css/styles.css HTTP/1.1" 200 -
+[ 2026-07-27 20:30:11,419 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:30:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[ 2026-07-27 20:33:53,917 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:33:53] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 20:33:53,949 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:33:53] "GET /static/css/styles.css HTTP/1.1" 200 -
+[ 2026-07-27 20:45:14,089 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:45:14] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 20:45:14,169 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:45:14] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+[ 2026-07-27 20:49:32,088 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:49:32] "POST /predictdata HTTP/1.1" 200 -
+[ 2026-07-27 20:49:32,181 ] 97 werkzeug - INFO - 127.0.0.1 - - [27/Jul/2026 20:49:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+[ 2026-07-27 20:57:57,370 ] 97 werkzeug - INFO -  * Detected change in 'd:\\ml project\\ml-projects\\stores-sales-prediction-ml-project-main\\stores-sales-prediction-ml-project-main\\app.py', reloading

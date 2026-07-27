@@ -1,0 +1,16 @@
+[ 2026-07-27 17:52:08,908 ] 24 root - INFO - Entered the data ingestion method or component
+[ 2026-07-27 17:52:08,920 ] 27 root - INFO - Read the dataset as dataframe
+[ 2026-07-27 17:52:08,970 ] 34 root - INFO - Train test split initiated
+[ 2026-07-27 17:52:09,020 ] 42 root - INFO - Data Injection Completted completed
+[ 2026-07-27 17:52:09,021 ] 27 root - INFO - Entered the data cleaning method or component
+[ 2026-07-27 17:52:09,038 ] 32 root - INFO - Read the dataset as dataframe
+[ 2026-07-27 17:52:09,049 ] 44 root - INFO - directory created
+[ 2026-07-27 17:52:09,061 ] 48 root - INFO - Train data saved
+[ 2026-07-27 17:52:09,077 ] 50 root - INFO - Test data saved
+[ 2026-07-27 17:52:09,077 ] 52 root - INFO - Train and test data cleaned
+[ 2026-07-27 17:52:09,096 ] 77 root - INFO - Read train and test data completed
+[ 2026-07-27 17:52:09,096 ] 79 root - INFO - Obtaining preprocessing object
+[ 2026-07-27 17:52:09,097 ] 54 root - INFO - Features to label-encode: ['Item_Fat_Content', 'Outlet_Location_Type']
+[ 2026-07-27 17:52:09,097 ] 55 root - INFO - Features to one-hot-encode: ['Item_Type', 'Outlet_Size', 'Outlet_Type']
+[ 2026-07-27 17:52:09,097 ] 56 root - INFO - Features to scale: ['Item_Weight', 'Item_MRP', 'Outlet_Age']
+[ 2026-07-27 17:52:09,097 ] 66 root - INFO - Train test split initiated

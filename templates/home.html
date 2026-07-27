@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RetailVision AI</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">
+            <i class="bi bi-bar-chart-line-fill"></i>
+            RetailVision AI
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#predict">
+                        Predict
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h1 class="display-4 fw-bold">
+                    RetailVision AI
+                </h1>
+
+                <p class="lead mt-3">
+
+                    AI-powered retail sales prediction platform that helps businesses estimate product sales using Machine Learning.
+
+                </p>
+
+                <div class="mt-4">
+
+                    <span class="badge bg-primary me-2 p-3">
+                        CatBoost Model
+                    </span>
+
+                    <span class="badge bg-success me-2 p-3">
+                        Sales Analytics
+                    </span>
+
+                    <span class="badge bg-dark p-3">
+                        AI Prediction
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <i class="bi bi-graph-up-arrow"
+                   style="font-size:160px;color:#2563EB;">
+                </i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- Form Container -->
+     <div class="container py-5" id="predict">
+    <div class="row g-4 align-items-start">
+
+    <!-- Left Side -->
+    <div class="col-lg-7">
+        <div class="form-card">
+          <h2 class="form-title">
+            Input your features and get your sales prediction
+          </h2>
+          <form action="{{ url_for('predict_datapoint')}}" method="post">
+            <!-- Item Weight -->
+            <div class="form-input">
+              <h6>What is the Item Weight of the Product?</h6>
+              <input
+                type="number"
+                name="Item_Weight"
+                min="4.56"
+                max="21.35"
+                step="1"
+                placeholder="Enter a number"
+                class="form-control"
+              />
+            </div>
+  
+            <!-- Item Fat Content Dropdown -->
+            <div class="form-input">
+              <h6>Is the Product Low Fat or Regular?</h6>
+              <select
+                name="Item_Fat_Content"
+                id="Item_Fat_Content"
+                class="form-control"
+              >
+                <option value="Low Fat">Low Fat</option>
+                <option value="Regular">Regular</option>
+              </select>
+            </div>
+
+            <!-- Item Type Dropdown -->
+             <!-- Item Type Dropdown -->
+<div class="form-input">
+    <h6>Category of the Product</h6>
+
+    <select name="Item_Type" id="Item_Type" class="form-control">
+        <option value="Dairy">Dairy</option>
+        <option value="Soft Drinks">Soft Drinks</option>
+        <option value="Meat">Meat</option>
+        <option value="Fruits and Vegetables">Fruits and Vegetables</option>
+        <option value="Household">Household</option>
+        <option value="Baking Goods">Baking Goods</option>
+        <option value="Snack Foods">Snack Foods</option>
+        <option value="Frozen Foods">Frozen Foods</option>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Health and Hygiene">Health and Hygiene</option>
+        <option value="Hard Drinks">Hard Drinks</option>
+        <option value="Canned">Canned</option>
+        <option value="Breads">Breads</option>
+        <option value="Starchy Foods">Starchy Foods</option>
+        <option value="Others">Others</option>
+        <option value="Seafood">Seafood</option>
+    </select>
+</div>
+            <!-- Item MRP -->
+            <div class="form-input">
+              <h6>What is the Retail Price of the Product?</h6>
+              <input
+                type="number"
+                name="Item_MRP"
+                min="31.49"
+                max="266.89"
+                step="1"
+                placeholder="Enter a number"
+                class="form-control"
+              />
+            </div>
+
+            <!-- Outlet Size Dropdown -->
+            <div class="form-input">
+              <h6>Store Size (Ground Area Covered)</h6>
+              <select name="Outlet_Size" id="Outlet_Size" class="form-control">
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+                <option value="Small">Small</option>
+              </select>
+            </div>
+
+            <!-- Outlet Location Type Dropdown -->
+            <div class="form-input">
+              <h6>Outlet Location Type</h6>
+              <select
+                name="Outlet_Location_Type"
+                id="Outlet_Location_Type"
+                class="form-control"
+              >
+                <option value="Tier 1">Tier 1</option>
+                <option value="Tier 2">Tier 2</option>
+                <option value="Tier 3">Tier 3</option>
+              </select>
+            </div>
+
+            <!-- Outlet Type Dropdown -->
+            <div class="form-input">
+              <h6>Outlet Type</h6>
+              <select name="Outlet_Type" id="Outlet_Type" class="form-control">
+                <option value="Supermarket Type1">Supermarket Type1</option>
+                <option value="Supermarket Type2">Supermarket Type2</option>
+                <option value="Grocery Store">Grocery Store</option>
+                <option value="Supermarket Type3">Supermarket Type3</option>
+              </select>
+            </div>
+
+            <!-- Outlet Age -->
+            <div class="form-input">
+              <h6>Age of the Store</h6>
+              <input
+                type="number"
+                name="Outlet_Age"
+                min="14"
+                max="36"
+                step="1"
+                placeholder="Enter a number"
+                class="form-control"
+              />
+            </div>
+
+            <!-- Predict Button -->
+            <div class="form-input">
+              <input
+                type="submit"
+                value="Get Prediction"
+                class="btn btn-primary predict-button"
+              />
+            </div>
+          </form>
+        </div>
+            </div>
+
+    <!-- Right Side -->
+    <div class="col-lg-5">
+
+        <div class="form-card">
+
+            <h3 class="text-center mb-4">
+                🤖 AI Prediction
+            </h3>
+
+            {% if results %}
+
+            <div class="text-center">
+
+                <h6 class="text-muted">
+                    Estimated Sales
+                </h6>
+
+                <h2 class="display-5 fw-bold text-primary">
+    ${{ "{:,.2f}".format(results) }}
+</h2>
+
+
+            </div>
+
+            <hr>
+
+            <div class="mb-3">
+                <strong>Model</strong>
+                <p>CatBoost Regressor</p>
+            </div>
+
+
+            <div class="mb-3">
+    <strong>Demand Level</strong><br>
+
+    <span class="badge bg-{{ badge }}">
+        {{ demand }}
+    </span>
+</div>
+
+<div class="mb-3">
+    <strong>Business Insight</strong>
+    <p>{{ status }}</p>
+</div>
+
+<div class="mb-3">
+    <strong>Recommendation</strong>
+
+    {% if demand == "High Demand" %}
+        <p>Increase inventory and prioritize this product.</p>
+
+    {% elif demand == "Moderate Demand" %}
+        <p>Maintain current inventory and monitor demand.</p>
+
+    {% else %}
+        <p>Reduce excess stock and improve marketing.</p>
+
+    {% endif %}
+</div>
+            {% else %}
+
+            <div class="text-center">
+
+                <i class="bi bi-bar-chart-line"
+                   style="font-size:70px;color:#2563eb;"></i>
+
+                <h5 class="mt-3">
+                    No Prediction Yet
+                </h5>
+
+                <p class="text-muted">
+                    Fill in the form and click
+                    <strong>Predict Sales</strong>.
+                </p>
+
+            </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+      </div>
+    </div>
+    </div>
+
+
+    <!-- Footer -->
+    <div class="container footer">
+      <p>© 2026 RetailVision AI | Developed by Dharchana M A</p>
+    </div>
+
+    <!-- Bootstrap and JavaScript -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
